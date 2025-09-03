@@ -1,7 +1,7 @@
 app_name = "test_github"
-app_title = "bench start"
-app_publisher = "fg"
-app_description = "ge"
+app_title = "itjei"
+app_publisher = "eg"
+app_description = "grr"
 app_email = "chanunrat.125469@gmail.com"
 app_license = "mit"
 
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "test_github",
 # 		"logo": "/assets/test_github/logo.png",
-# 		"title": "bench start",
+# 		"title": "itjei",
 # 		"route": "/test_github",
 # 		"has_permission": "test_github.api.permission.has_app_permission"
 # 	}
